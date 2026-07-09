@@ -1,0 +1,60 @@
+{
+    "ABC_EXPORT_FLAGS":  {
+                             "RENDERABLE_ONLY":  true,
+                             "STRIP_NAMESPACES":  true,
+                             "UV_WRITE":  true,
+                             "WRITE_COLOR_SETS":  true,
+                             "WRITE_FACE_SETS":  true,
+                             "WORLD_SPACE":  true,
+                             "WRITE_VISIBILITY":  true,
+                             "WRITE_UV_SETS":  true
+                         },
+    "CACHE":  {
+                  "BACKUP_FOLDER":  "backUp",
+                  "FOLDER":  "cache",
+                  "ROOT":  "seq_name/shot_name/",
+                  "VERSION":  "001"
+              },
+    "COMPONENT_IDENTIFIERS":  {
+                                  "BODY_COMPONENTS":  [
+                                                          "*"
+                                                      ],
+                                  "BROW_COMPONENTS":  [
+                                                          "brow_\\w+|\\w+_brow|\\w+_brow_\\w+"
+                                                      ],
+                                  "EYE_COMPONENTS":  [
+                                                         "eye_\\w+|\\w+_eye|\\w+_eye_\\w+"
+                                                     ],
+                                  "MOUTH_COMPONENTS":  [
+                                                           "mouth_\\w+|\\w+_mouth|\\w+_mouth_\\w+"
+                                                       ]
+                              },
+    "PROJECTDRIVE":  [
+                         "L"
+                     ],
+    "PROJECTNAME":  "sample_project",
+    "PROJECT_VARIANTS":  [""],
+    "REFERENCE":  {
+                      "ASSET_TYPES":  {
+                                          "background":  "bg",
+                                          "background_extra":  "bge",
+                                          "camera":  "camera",
+                                          "character":  "char",
+                                          "prop":  "prop"
+                                      },
+                      "MAYA_RIG_FOLDER":  "rig",
+                      "REVISION_FOLDER":  "r",
+                      "RIG_TYPES":  {
+                                        "animation":  "anim",
+                                        "render":  "render"
+                                    }
+                  },
+    "SETS":  {
+                 "RENDER_GEO":  "render_geo_set"
+             },
+    "SMOOTH_PREFERENCES":  {
+                               "assets":  {
+
+                                          }
+                           }
+}
